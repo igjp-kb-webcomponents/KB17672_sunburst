@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="wc.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ignite UI for WebComponents App</title>
+  </head>
+  <body class="ig-typography ig-scroll">
+      <igc-doughnut-chart id="doughnutChart" width="800px" height="500px" inner-extent="0">
+        <igc-ring-series name="regionSeries"
+                id="regionSeries"
+                label-member-path="RegionName"
+                labels-position="BestFit"
+                value-member-path="Value1"
+                others-category-threshold="0">
+        </igc-ring-series>
+        <igc-ring-series name="branchSeries"
+                id="branchSeries"
+                label-member-path="BranchName"
+                labels-position="BestFit"
+                value-member-path="Value1"
+                others-category-threshold="0">
+        </igc-ring-series>
+      </igc-doughnut-chart>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
